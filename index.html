@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span>A.Mohamed Shafi</span></h1>
+            <p>A passionate data enthusiast 🚀</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p>Curious data enthusiast with strong skills in Excel, SQL, and Python for data exploration and insight generation. Experienced in cleaning, transforming, and visualizing data to support decision-making through clear storytelling. Currently working on impactful projects like badminton rank forecasting and Indian weather trend analysis. Driven to solve real-world problems using data and contribute meaningfully in a collaborative analytics team. Actively seeking impactful internship opportunities to apply my skills and grow in a data-driven environment.</p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Deep Learning-Based Face Recognition System</h3>
+                <ul>
+                    <li>Implemented facial identification using CNNs (FaceNet, VGG-Face) and embedding extraction</li>
+                    <li>Verified identities using cosine and Euclidean distance metrics</li>
+                    <li>Tools: TensorFlow, Keras, OpenCV, Dlib</li>
+                </ul>
+            </div>
+            <div class="project-card">
+                <h3>Real-Time Object Detection with YOLOv5</h3>
+                <ul>
+                    <li>Trained a YOLOv5 model using PyTorch for real-time object localization and classification</li>
+                    <li>Optimized anchor boxes, grid prediction, and applied non-maximum suppression</li>
+                    <li>Tools: PyTorch, OpenCV, YOLOv5</li>
+                </ul>
+            </div>
+            <div class="project-card">
+                <h3>Indian Weather Data Analytics</h3>
+                <ul>
+                    <li>Conducted EDA and correlation analysis on multi-year Indian climate datasets</li>
+                    <li>Identified seasonal patterns using heatmaps, histograms, and scatter plots</li>
+                    <li>Tools: Pandas, Seaborn, Matplotlib</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <p id="form-status"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 A.Mohamed Shafi | All rights reserved</p>
+    </footer>
+
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
